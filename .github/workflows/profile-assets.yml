@@ -19,20 +19,11 @@ jobs:
       - name: Prepare asset directory
         run: mkdir -p profile
 
-      - name: Generate stats card
-        uses: stats-organization/github-readme-stats-action@v2.1.1
-        with:
-          card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&theme=github_dark&include_all_commits=true
-          path: profile/stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-          fail_on_error: true
-
       - name: Generate top languages card
         uses: stats-organization/github-readme-stats-action@v2.1.1
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=7&theme=github_dark
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=7&theme=github_dark&locale=pt-br
           path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
