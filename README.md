@@ -1,31 +1,39 @@
-## Olá, eu sou o Claudinei Ferreira.
+## Olá, eu sou o Claudinei Ferreira, desenvolvedor de Software.
 
- <div>  
-  <img height="200em" width="370em" src="https://github-readme-stats.vercel.app/api?username=claudinei-ferreira&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true"/>
-  <img height="200em" width="370em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=claudinei-ferreira&layout=compact&langs_count=7&theme=github_dark"/>
+Trabalho com PHP, Laravel e aplicações web.
 
-</div>
-<div style="display: inline_block"><br>
-  <code><img align="center" alt="Claudinei-Docker" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/docker/docker-original.svg"></code>
-  <code><img align="center" alt="Claudinei-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg"></code>
-  <code><img align="center" alt="Claudinei-JQuery" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jquery/jquery-original.svg"></code>
-  <code><img align="center" alt="Claudinei-VueJS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg"></code>
-  <code><img align="center" alt="Claudinei-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg"></code>
-  <code><img align="center" alt="Claudinei-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg"></code>
-  <code><img align="center" alt="Claudinei-PHP" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg"></code>
-  <code><img align="center" alt="Claudinei-Laravel" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-original.svg"></code>
-  <code><img align="center" alt="Claudinei-Livewire" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/livewire/livewire-original.svg"></code>
-  <code><img align="center" alt="Claudinei-VsCode" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg"></code>
-  <code><img align="center" alt="Claudinei-Mysql" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg"></code>
-  
-</div>
- <br>
-<div>
-  <a href="https://www.youtube.com/channel/UCNJN_2Ms3ngq4a4XKUzwgwg" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" target="_blank"></a>  
-  <a href="https://www.instagram.com/claudinei_jesus/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
- 	<a href="https://www.twitch.tv/claudinei_jesus" target="_blank"><img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" target="_blank"></a> 
-  <a href = "mailto:claufersus@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/claudinei-ferreira-de-jesus" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-  
-  ![Snake animation](https://github.com/claudinei-ferreira/claudinei-ferreira/blob/output/github-contribution-grid-snake.svg)
-</div>
+<a href="https://www.linkedin.com/in/claudinei-ferreira-de-jesus" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:claufersus@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
+
+### Stack
+
+<p>
+  <img height="40" width="40" alt="Docker" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/docker/docker-original.svg">
+  <img height="40" width="40" alt="JavaScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/javascript/javascript-plain.svg">
+  <img height="40" width="40" alt="jQuery" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/jquery/jquery-original.svg">
+  <img height="40" width="40" alt="Vue.js" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/vuejs/vuejs-original.svg">
+  <img height="40" width="40" alt="HTML" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/html5/html5-original.svg">
+  <img height="40" width="40" alt="CSS" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/css3/css3-original.svg">
+  <img height="40" width="40" alt="PHP" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/php/php-original.svg">
+  <img height="40" width="40" alt="Laravel" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/laravel/laravel-original.svg">
+  <img height="40" width="40" alt="Livewire" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/livewire/livewire-original.svg">
+  <img height="40" width="40" alt="VS Code" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/vscode/vscode-original.svg">
+  <img height="40" width="40" alt="MySQL" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/mysql/mysql-original.svg">
+</p>
+
+### Estatísticas
+
+<p>
+  <img height="200" alt="Estatísticas do GitHub" src="./profile/stats.svg">
+  <img height="200" alt="Linguagens mais usadas" src="./profile/top-langs.svg">
+</p>
+
+### Conteúdo e redes
+
+<a href="https://www.youtube.com/channel/UCNJN_2Ms3ngq4a4XKUzwgwg" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
+<a href="https://www.instagram.com/claudinei_jesus/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+<a href="https://www.twitch.tv/claudinei_jesus" target="_blank"><img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch"></a>
+
+<p>
+  <img alt="Animação da grade de contribuições" src="./profile/snake.svg">
+</p>
