@@ -8,23 +8,18 @@ Trabalho com PHP, Laravel e aplicações web.
 ### Stack
 
 <p>
-  <img height="40" width="40" alt="Docker" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/docker/docker-original.svg">
-  <img height="40" width="40" alt="JavaScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/javascript/javascript-plain.svg">
-  <img height="40" width="40" alt="jQuery" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/jquery/jquery-original.svg">
-  <img height="40" width="40" alt="Vue.js" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/vuejs/vuejs-original.svg">
-  <img height="40" width="40" alt="HTML" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/html5/html5-original.svg">
-  <img height="40" width="40" alt="CSS" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/css3/css3-original.svg">
   <img height="40" width="40" alt="PHP" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/php/php-original.svg">
   <img height="40" width="40" alt="Laravel" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/laravel/laravel-original.svg">
   <img height="40" width="40" alt="Livewire" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/livewire/livewire-original.svg">
-  <img height="40" width="40" alt="VS Code" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/vscode/vscode-original.svg">
+  <img height="40" width="40" alt="Vue.js" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/vuejs/vuejs-original.svg">
+  <img height="40" width="40" alt="JavaScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/javascript/javascript-plain.svg">
   <img height="40" width="40" alt="MySQL" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/mysql/mysql-original.svg">
+  <img height="40" width="40" alt="Docker" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/docker/docker-original.svg">
 </p>
 
-### Estatísticas
+### Linguagens
 
 <p>
-  <img height="200" alt="Estatísticas do GitHub" src="./profile/stats.svg">
   <img height="200" alt="Linguagens mais usadas" src="./profile/top-langs.svg">
 </p>
 
